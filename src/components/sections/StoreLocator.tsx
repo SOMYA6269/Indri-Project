@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useMemo, useState } from "react";
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { ASSETS } from "@/lib/assets";
@@ -67,7 +67,7 @@ export function StoreLocator() {
     "Travel Retail": "TRAVEL",
   };
 
-  const containerVariants = {
+  const containerVariants: Variants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
@@ -78,12 +78,12 @@ export function StoreLocator() {
     },
   };
 
-  const itemVariants = {
+  const itemVariants: Variants = {
     hidden: { opacity: 0, y: 20 },
     visible: {
       opacity: 1,
       y: 0,
-      transition: { type: "spring", stiffness: 100 },
+      transition: { type: "spring" as const, stiffness: 100 },
     },
   };
 
@@ -266,7 +266,7 @@ export function StoreLocator() {
                             {store.name}
                           </p>
                           <p className="mt-1 text-xs text-white/60">
-                            {store.city}, {store.state}
+                            {store.city}, {'state' in store ? store.state : store.country}
                           </p>
                           <div className="mt-3 space-y-1 text-xs text-white/50">
                             <p><span className="text-gold">Address:</span> {store.address}</p>
