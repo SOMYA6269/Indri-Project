@@ -1,0 +1,25 @@
+Copy your media into this folder using these filenames (optional — Unsplash fallbacks load automatically):
+
+logo.png
+indri-banner.jpg
+indri-new.jpg
+texture.jpg
+product-1.jpg
+product-2.jpg
+product-3.jpg
+gallery-1.jpg
+gallery-2.jpg
+factory.jpg
+showroom.jpg
+world-map.webp
+bottle.jpg
+hero-video.mp4 (optional — wire in Hero.tsx)
+
+Previous bundle names (rename when copying):
+  indri-banner-1 1.jpg → indri-banner.jpg
+  indri-new.jpg → indri-new.jpg
+  indri-world-map.webp → world-map.webp
+  gallery-image1.jpg → gallery-1.jpg
+  founders-reserve-banner.jpg → factory.jpg
+  mumbai_banner_home.webp → showroom.jpg
+  dru.jpg → bottle.jpg
